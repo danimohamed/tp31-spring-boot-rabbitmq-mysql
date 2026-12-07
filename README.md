@@ -9,14 +9,14 @@ Deux mini-projets Spring Boot exploitant **RabbitMQ (AMQP)** : le premier valide
 `2ite_micro_message_exchange` (topic, routing key `message_routingKey`) → `2ite_micro_message_queue`,
 consommée par `MessageListener` (`CustomMessage` sérialisé par `Jackson2JsonMessageConverter`).
 
-![Mini-projet 1](screenshots/01-mini-projet-json.png)
+![Mini-projet 1](screenshots/01-mini-projet1-json.png)
 
 ## Mini-projet 2 — messagerie + persistance MySQL (exchange direct)
 
 `user.exchange` (direct, `user.routingkey`) → `user.queue` → `ConsumerService` qui enregistre chaque
 `User` en base (`ddl-auto: update`) et trace `persisted ...` / `User recieved: ...`.
 
-![Mini-projet 2](screenshots/02-mini-projet-mysql.png)
+![Mini-projet 2](screenshots/02-mini-projet2-mysql.png)
 
 ## Architecture
 
